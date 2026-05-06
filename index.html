@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>あなたの名前 | 活動紹介</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body{
+      font-family:sans-serif;
+      margin:0;
+      line-height:1.6;
+    }
+
+    header{
+      background:#111;
+      color:white;
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    section{
+      padding:60px 20px;
+      max-width:800px;
+      margin:auto;
+    }
+
+    .contact{
+      background:#f4f4f4;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#222;
+      color:white;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>A1</h1>
+  <p></p>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>
+    自己紹介を書く。
+  </p>
+</section>
+
+<section>
+  <h2>Activity</h2>
+  <ul>
+    <li>活動1</li>
+    <li>活動2</li>
+    <li>活動3</li>
+  </ul>
+</section>
+
+<section class="contact">
+  <h2>Contact</h2>
+
+  <form action="https://api.web3forms.com/submit" method="POST">
+
+    <input type="hidden" name="access_key" value="YOUR_KEY">
+
+    <input type="text" name="name" placeholder="名前" required>
+
+    <input type="email" name="email" placeholder="メール">
+
+    <textarea name="message" placeholder="メッセージ"></textarea>
+
+    <button type="submit">送信</button>
+
+  </form>
+
+</section>
+
+<footer>
+  <p></p>
+</footer>
+
+</body>
+</html>
